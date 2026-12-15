@@ -1,0 +1,22 @@
+{
+    "folders": [
+        {
+            "name": "Taschenrechner (Mac-App)",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "code-runner.executorMap": {
+            "cpp": "cd \"$workspaceRoot\" && ./run-macos-app.sh",
+            "objective-cpp": "cd \"$workspaceRoot\" && ./run-macos-app.sh"
+        },
+        "code-runner.ignoreSelection": true,
+        "code-runner.saveAllFilesBeforeRun": true,
+        "code-runner.runInTerminal": true
+    },
+    "extensions": {
+        "recommendations": [
+            "formulahendry.code-runner"
+        ]
+    }
+}

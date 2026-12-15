@@ -1,0 +1,8 @@
+/build/
+/taschenrechner
+/taschenrechner.exe
+/rechner_tests
+/rechner_tests.exe
+/rechner-verlauf.tsv
+/rechner-verlauf.tsv.lock
+/rechner-verlauf.tsv.tmp
